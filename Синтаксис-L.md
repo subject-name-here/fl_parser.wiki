@@ -10,7 +10,7 @@ X - множество идентификаторов.
 
 Тело: `B` =  `begin(S;)*end`.
 
-Строки: `S` =  `С | X := E | write\(E\) | read\(X\) | while(E) do B | if(E)then B else B | return E`
+Строки: `S` =  `С | X := E | write\(E\) | read\(X\) | while\(E\) do B | if\(E\)then B else B | return\(E\)`
 
 Выражение: `E` =  `C | X | N | -N | E~E | \(E\)`, где `N` - положительное число.
 
