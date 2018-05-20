@@ -1,5 +1,5 @@
 ```
-Function1() begin write(22); end;
+Function1() begin write(2+2); end;
 begin
 write(42);
 Function1();
