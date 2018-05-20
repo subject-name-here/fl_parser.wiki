@@ -1,8 +1,8 @@
 ```
-Function1() begin write(2+2); end;
+function1() begin write(2+2); end;
 begin
 write(42);
-Function1();
+function1();
 end
 
 ```
