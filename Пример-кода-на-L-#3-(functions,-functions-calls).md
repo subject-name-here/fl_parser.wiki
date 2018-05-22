@@ -1,3 +1,4 @@
+```
 f1(x, y) begin
  return (x + y);
 end;
@@ -15,3 +16,4 @@ begin
  y := f2(f2(f2(f2(x + f1(x, x)))));
  return y;
 end
+```
